@@ -1,4 +1,6 @@
-# AGENTS.md
+本模板用于项目`docs/handoff/current.md`。完成或失效后归档至`docs/archive/<日期>/`；没有剩余任务时当前文件只写“无待执行任务”和必要索引。根AGENTS只留长期规则和指针。
+
+# 当前交接
 
 ## GOALS
 

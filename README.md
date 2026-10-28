@@ -34,7 +34,7 @@ Executor 依本批首派池状态实际推进首派原项或已派原项，交�
 
 ## 文件与安装
 
-[supervisor/SKILL.md](supervisor/SKILL.md)是完整强制流程，[executor/SKILL.md](executor/SKILL.md)是执行角色技能，[AGENTS-template.md](AGENTS-template.md)提供共享需求、进度、裁决与执行入口。Supervisor必须具备真实子代理工具；安装文件不等于当前宿主具有该能力。
+[supervisor/SKILL.md](supervisor/SKILL.md)是完整强制流程，[executor/SKILL.md](executor/SKILL.md)是执行角色技能，[AGENTS-template.md](docs/templates/AGENTS-template.md)提供根目录长期规则与文档指针。Supervisor必须具备真实子代理工具；安装文件不等于当前宿主具有该能力。
 
 ~~~bash
 # Codex
@@ -52,3 +52,12 @@ cp -r supervisor executor <你的项目>/.claude/skills/
 ## License
 
 [MIT](LICENSE)
+
+## 文档布局
+
+根`AGENTS.md`只保存长期规则和指针，详细交接固定在`docs/handoff/current.md`。当前交接只留未结事项；完成、结束或被替代的任务归档到`docs/archive/<日期>/`，新任务不自动执行旧队列。
+
+- [根入口模板](docs/templates/AGENTS-template.md)：复制为项目根AGENTS.md。
+- [当前交接模板](docs/templates/handoff-template.md)：复制为项目docs/handoff/current.md，引用唯一计划和原回执。
+
+计划、审计、验证说明分别放`docs/plans/`、`docs/audit/`、`docs/testing/`。文档同步按用户授权和项目保密约定精确选取，不改变执行端禁推边界；纯文档整理不触发产品启动或重启。
